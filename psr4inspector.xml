@@ -1,0 +1,29 @@
+<extension type="component" method="upgrade">
+  <name>com_psr4inspector</name>
+  <creationDate>2025-09-01</creationDate>
+  <author>NicolauRoca.dev</author>
+  <authorEmail>data@nicolauroca.com</authorEmail>
+  <authorUrl>https://nicolauroca.dev</authorUrl>
+  <version>1.0.0</version>
+  <license>GPL-2.0-or-later</license>
+  <description>PSR-4 Autoload &amp; Namespace Inspector (Admin) for Joomla 5</description>
+
+  <namespace path="src">Nico\Component\Psr4inspector</namespace>
+
+  <administration>
+    <menu>PSR-4 Inspector</menu>
+    <files folder="admin">
+      <folder>services</folder>
+      <folder>src</folder>
+      <folder>tmpl</folder>
+      <folder>language</folder>
+      <filename>access.xml</filename>
+      <filename>config.xml</filename>
+    </files>
+    <languages folder="admin/language">
+      <language tag="en-GB">en-GB/en-GB.com_psr4inspector.ini</language>
+      <language tag="es-ES">es-ES/es-ES.com_psr4inspector.ini</language>
+    </languages>
+  </administration>
+
+</extension>

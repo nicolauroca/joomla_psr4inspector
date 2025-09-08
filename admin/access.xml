@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<access component="com_psr4inspector">
+  <section name="component">
+    <!-- Puede acceder al componente (menú de Components) -->
+    <action name="core.manage" title="COM_PSR4INSPECTOR_ACL_MANAGE_TITLE" description="COM_PSR4INSPECTOR_ACL_MANAGE_DESC" />
+
+    <!-- Puede regenerar la caché PSR-4 -->
+    <action name="com_psr4inspector.regen" title="COM_PSR4INSPECTOR_ACL_REGEN_TITLE" description="COM_PSR4INSPECTOR_ACL_REGEN_DESC" />
+
+    <!-- Admin total (ya existe en Joomla; lo mostramos por claridad en la UI) -->
+    <action name="core.admin" title="JCONFIG_PERMISSIONS_LABEL" description="JLIB_RULES_RULE_CORE_ADMINISTRATE" />
+  </section>
+</access>
