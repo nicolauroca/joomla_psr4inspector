@@ -108,28 +108,27 @@ Open **System → Global Configuration → PSR-4 Inspector → Permissions**.
 
 ## File Layout (installed)
 
-administrator/components/com_psr4inspector/
-├─ access.xml
-├─ config.xml
-├─ psr4inspector.xml ← manifest
-├─ services/
-│ └─ provider.php ← DI service provider
-├─ src/
-│ ├─ Extension/
-│ │ └─ Psr4inspectorComponent.php ← MVCComponent
-│ ├─ Controller/
-│ │ ├─ DisplayController.php ← default view = dashboard
-│ │ └─ ToolsController.php ← task tools.regen (CSRF + ACL)
-│ ├─ Model/
-│ │ └─ DashboardModel.php ← loads/summarizes PSR-4 map
-│ └─ View/
-│ └─ Dashboard/HtmlView.php ← uses params, sets toolbar
-├─ tmpl/
-│ └─ dashboard/default.php ← adminForm + token + table
-└─ language/
-├─ en-GB/en-GB.com_psr4inspector.ini
-└─ es-ES/es-ES.com_psr4inspector.ini
-
+    administrator/components/com_psr4inspector/
+    ├─ access.xml
+    ├─ config.xml
+    ├─ psr4inspector.xml ← manifest
+    ├─ services/
+    │ └─ provider.php ← DI service provider
+    ├─ src/
+    │ ├─ Extension/
+    │ │ └─ Psr4inspectorComponent.php ← MVCComponent
+    │ ├─ Controller/
+    │ │ ├─ DisplayController.php ← default view = dashboard
+    │ │ └─ ToolsController.php ← task tools.regen (CSRF + ACL)
+    │ ├─ Model/
+    │ │ └─ DashboardModel.php ← loads/summarizes PSR-4 map
+    │ └─ View/
+    │ └─ Dashboard/HtmlView.php ← uses params, sets toolbar
+    ├─ tmpl/
+    │ └─ dashboard/default.php ← adminForm + token + table
+    └─ language/
+    ├─ en-GB/en-GB.com_psr4inspector.ini
+    └─ es-ES/es-ES.com_psr4inspector.ini
 
 ---
 
@@ -170,4 +169,5 @@ administrator/components/com_psr4inspector/
 ## License
 
 This project is licensed under **GPL-2.0-or-later**.  
+
 See the `LICENSE` file included in the package.
